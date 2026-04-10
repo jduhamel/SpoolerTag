@@ -1,0 +1,3 @@
+[submodule "android/SpoolPainter"]
+	path = android/SpoolPainter
+	url = git@github.com:ni4223/SpoolPainter
